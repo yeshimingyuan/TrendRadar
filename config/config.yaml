@@ -152,6 +152,11 @@ rss:
       url: "https://www.animecorner.me/feed/"
       max_age_days: 2
 
+    - id: "anime-trending"
+      name: "Anime Trending News"
+      url: "https://anitrendz.net/news/feed/"
+      max_age_days: 2
+
     # 自定义源示例
     # - id: "custom-feed"
     #   name: "自定义源"
