@@ -26,3 +26,5 @@ jobs:
           keep_minimum_runs: 0
           delete_workflow_by_state_pattern: "ALL"
           delete_run_by_conclusion_pattern: "ALL"
+
+# touch: 重新注册工作流 (2026-12-31)
